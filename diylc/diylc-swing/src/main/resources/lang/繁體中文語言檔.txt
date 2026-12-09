@@ -1,0 +1,742 @@
+#start-internal
+icon=china
+#end-internal
+(Building Blocks)|(建構區塊)
+(Favorites)|(收藏)
+(Recently Used)|(最近使用)
+180 degrees clockwise|順時針180度
+270 degrees clockwise|順時針270度
+90 degrees clockwise|順時針90度
+A variant with that name already exists. Overwrite?|已存在同名變體。是否覆蓋？
+About|關於
+Above|上方
+Access User Files|存取使用者檔案
+Add Flexible Leads|新增柔性引線
+Add Validation Step|新增驗證步驟
+All Connected|全部連線
+Alpha|透明度
+Analyze|分析
+Analyze Guitar Diagrams|分析吉他圖表
+Angle|角度
+Anti-Aliasing|抗鋸齒
+Arrow Size|箭頭大小
+Author|作者
+Auto-Create Pads|自動建立焊盤
+Auto-Convert Units|自動轉換單位
+Auto-Edit Mode|自動編輯模式
+Base|基座
+Below|下方
+Blueprint|藍圖
+Board|電路板
+Boards|電路板
+Board Color|電路板顏色
+Board Width|電路板寬度
+Bobbin 1|線軸1
+Bobbin 2|線軸2
+Body|主體
+Border|邊框
+Border Thickness|邊框厚度
+Both|兩者
+Both Sides|兩側
+Bottom|底部
+Bottom Left|左下
+Bottom Right|右下
+Bracket|支架
+Bring Forward|前移一層
+Bring Selection to Front|將選擇移到最前
+Buffer|緩衝區
+Center|中心
+Center Negative|中心負極
+Center Positive|中心正極
+Center Terminal|中心端子
+Central|中央
+Change Password|更改密碼
+Channel|通道
+Chassis|機箱
+Check Trace Proximity|檢查走線間距
+Circular|圓形
+Click on a component to highlight area directly or indirectly connected to the area below the cursor. To continue editing, this mode needs to be switched OFF|點選元件以高亮顯示與游標下方區域直接或間接連線的區域。要繼續編輯，需要關閉此模式
+Click on the canvas to create a new %s or press %s to cancel|在畫布上點選以建立新的%s或按%s取消
+Click on the canvas to set the %s control point of a new %s or press %s to cancel|在畫布上點選以設定新%s的%s控制點或按%s取消
+Click the lightbulb icon in the bottom-right corner of the window for more info.|點選視窗右下角的燈泡圖示以獲取更多資訊。
+Click to fetch the most recent public announcement|點選獲取最新公告
+Click to show recent changes and updates|點選顯示最近的更改和更新
+Click to toggle to the next option|點選切換到下一個選項
+Coil|線圈
+Coil Border|線圈邊框
+Coil Length|線圈長度
+Coil Width|線圈寬度
+Color|顏色
+Color 1|顏色1
+Color 2|顏色2
+Color code|顏色程式碼
+Column Spacing|列間距
+Columns|列
+Component|元件
+Component API|元件API
+Components|元件
+Config|配置
+Connector|聯結器
+Connector (Mirrored)|聯結器（映象）
+Connectivity|聯結器
+Contacts|觸點
+Continuous Creation|連續建立
+Coordinate Color|座標顏色
+Coordinate Origin|座標原點
+Coordinates|座標
+Copy|複製
+Core|核心
+Core Border|核心邊框
+Core Thickness|核心厚度
+Core Width|核心寬度
+Could not create a new file. Check the log for details.|無法建立新檔案。請檢視日誌瞭解詳情。
+Could not create component. Check log for details.|無法建立元件。請檢視日誌瞭解詳情。
+Could not fetch public announcements.|無法獲取公告。
+Could not save the project to file. Check the log for details.|無法將專案儲存到檔案。請檢視日誌瞭解詳情。
+Could not set component type slot. Check log for details.|無法設定元件型別插槽。請檢視日誌瞭解詳情。
+Cover|蓋子
+Create B.O.M.|建立物料清單
+Create New Account|建立新賬戶
+Current|當前
+Cut|剪下
+Cut Between Holes|在孔之間切割
+Cut Orientation|切割方向
+DIP (Mirrored)|DIP（映象）
+DP3T (Standard 3-Position Strat)|DP3T（標準3檔Strat）
+DP3T (Standard 5-Position Strat)|DP3T（標準5檔Strat）
+DP4T (4-Position Tele)|DP4T（4檔Tele）
+Dark|深色
+Dashed|虛線
+Decimals|小數
+Default|預設
+Default Font|預設字型
+Default Font Size|預設字型大小
+Delete Selection|刪除選擇
+Description|描述
+Diameter|直徑
+Directional|定向
+Directly heated|直接加熱
+Display|顯示
+Dog Ear|狗耳
+Dot Spacing|點間距
+Donate|捐贈
+Dotted|點線
+Drag control point(s) of|拖動控制點
+Drag the mouse over the canvas to place a new|在畫布上拖動滑鼠以放置新的
+Dual Rail Humbucker|雙軌拾音器
+Dual Rods|雙杆
+Duodecar B12C|Duodecar B12C
+Duplicate|複製
+Edges|邊緣
+Edit|編輯
+Edit Project Settings|編輯專案設定
+Edit Selection|編輯選擇
+Electrode Labels|電極標籤
+Electro-Mechanical|機電
+Enable Cache Boost|啟用快取加速
+End Arrow|結束箭頭
+Enjoying DIYLC? Click here to buy me a coffee :)|喜歡DIYLC？點選這裡請我喝杯咖啡 :)
+Error|錯誤
+Error occurred while editing selection. Check the log for details.|編輯選擇時發生錯誤。請檢視日誌瞭解詳情。
+Exit|退出
+Expand Selection|擴充套件選擇
+Explicit Dimensions|顯式尺寸
+Explicit Length|顯式長度
+Explicit Width|顯式寬度
+Export Building Blocks|匯出建構區塊
+Export Grid|匯出網格
+Export Variants|匯出變體
+Export to PDF|匯出為PDF
+Export to PNG|匯出為PNG
+Extra Working Area|額外工作區
+Eyelet color|孔眼顏色
+FAQ|常見問題
+File|檔案
+Filtertron|Filtertron
+Find|查詢
+Five|五
+Flip|翻轉
+Folded|摺疊
+Font|字型
+Font Bold|粗體
+Font Italic|斜體
+Font Size|字型大小
+Font Size Override|字型大小覆蓋
+Four|四
+Full|完整
+Fuse|保險絲
+Generate DIYLC Netlist|生成DIYLC網表
+Generate Spice Netlist|生成Spice網表
+Grid|網格
+Grid Spacing|網格間距
+Group Selection|組合選擇
+Guitar|吉他
+Half|一半
+Hardware Acceleration|硬體加速
+Heaters|加熱器
+Height|高度
+Help|幫助
+Hi-Quality Rendering|高品質渲染
+Highlight Connected Areas|高亮連線區域
+Hole|孔
+Hole Size|孔徑
+Hole Spacing|孔間距
+Hole size|孔徑
+Holes per strip|每條帶孔數
+Horizontal|水平
+Horizontal Alignment|水平對齊
+Horizontal Large|水平大
+Horizontal Medium|水平中
+Horizontal Small 1|水平小1
+Horizontal Small 2|水平小2
+Horizontal X-Small|水平超小
+Humbucking|降噪
+If this box is checked application will use the current value as a<br>default when creating new components of the same type|如果選中此框，應用程式將在建立相同型別的新元件時使用當前值作為<br>預設值
+Image|影象
+Immediate Only|僅立即
+Import|匯入
+Import Building Blocks|匯入建構區塊
+Import Netlist|匯入網表
+Import Variants|匯入變體
+In-Line D-44|直插D-44
+In-line|直插
+Indent|縮排
+Information|資訊
+Inline|內聯
+Input error for "%s": %s|"%s"的輸入錯誤：%s
+Inside color|內部顏色
+Integration|整合
+Invert polarity|反轉極性
+Label|標籤
+Label Color|標籤顏色
+Label Orientation|標籤方向
+Label Position|標籤位置
+Labels|標籤
+Language|語言
+Language selection will be applied after the application is restarted.|語言選擇將在應用程式重啟後生效。
+Layer|圖層
+Layers|圖層
+Lead Color|引線顏色
+Lead Count|引線數量
+Lead Length|引線長度
+Lead Spacing|引線間距
+Left|左
+Left-to-Right|從左到右
+Left click to instantiate this component, right click for more options|左鍵點選以例項化此元件，右鍵點選以獲取更多選項
+Legs|引腳
+Length|長度
+Letters|字母
+Light|淺色
+Lock|鎖定
+Log In|登入
+Log Out|登出
+Look for|查詢
+Lug Size|焊片尺寸
+Lugs|焊片
+Make a Donation|捐贈
+Manage Account|管理賬戶
+Manage My Uploads|管理我的上傳
+Mark Common Lugs|標記公共焊片
+Marker|標記
+Marker Size|標記大小
+Mini|迷你
+Miniature|微型
+Mirror Horizontally|水平映象
+Mirror Selection|映象選擇
+Mirror Vertically|垂直映象
+Mirroring operation will change the circuit. Do you want to continue?|映象操作將改變電路。是否繼續？
+Misc|雜項
+Model|型號
+Mono|單聲道
+Mount|安裝
+Mounting Lugs|安裝焊片
+Mouse Wheel Zoom|滑鼠滾輪縮放
+Moveable Label|可移動標籤
+Name|名稱
+Negative|負
+New|新建
+New version available|新版本可用
+No new public announcements available.|沒有新的公告。
+No|否
+None|無
+North|北
+Noval B9A|Noval B9A
+Nudge|微調
+Numbers|數字
+Nut|螺母
+Octal|八腳
+Offset|偏移
+One Side|一側
+Open|開啟
+Opposing Points|相對點
+Orientation|方向
+Outer Foil|外層箔
+Outer Foil Mark|外層箔標記
+Outline Mode|輪廓模式
+Outside|外部
+Oval horizontal|水平橢圓
+Oval vertical|垂直橢圓
+Pad Color|焊盤顏色
+Panel|面板
+Passive|被動元件
+Paste|貼上
+Pin Arrangement|引腳排列
+Pin Color|引腳顏色
+Pin Spacing|引腳間距
+Pinout|引腳排列
+Pins|引腳
+Play Test|播放測試
+Plugin API|外掛API
+Point Count|點數
+Polarity|極性
+Polarized|極性
+Pole Color|極顏色
+Pole Pieces|極片
+Pole Pieces 1|極片1
+Pole Pieces 2|極片2
+Positions|位置
+Positive|正
+Power Rating|功率
+Power Strip|電源條
+Primary CT|初級中心抽頭
+Print...|列印...
+Project|專案
+Project Cloud|專案雲
+Public Announcement|公告
+Radius|半徑
+Rail|軌道
+Recent Files|最近檔案
+Recent Updates|最近更新
+Redo|重做
+Renumber On Paste|貼上時重新編號
+Renumber Selection|重新編號選擇
+Resistance|電阻
+Reverse (standing)|反向（立式）
+Right|右
+Rim|邊緣
+Rods|杆
+Rotate Clockwise|順時針旋轉
+Rotate Counterclockwise|逆時針旋轉
+Rotate Selection|旋轉選擇
+Round|圓形
+Round WOG A|圓形WOG A
+Round WOG B|圓形WOG B
+Row Spacing|行間距
+Rows|行
+Ruler Inch Subdivision...|標尺英寸細分...
+Same Type Only|僅相同型別
+Save|儲存
+Save As|另存新檔
+Save as Variant|另存新檔變體
+Scale|比例
+Schematic Symbols|原理圖符號
+Screws|螺絲
+Selection|選擇
+Selection Size|選擇大小
+Selection is empty.|選擇為空。
+Search The Cloud|搜尋雲
+Searchable Tree|可搜尋樹
+Secondary CT|次級中心抽頭
+Select All|全選
+Selected component(s) have reached the bottom of their layer. Do you want to force the selection to the back?|所選元件已到達其圖層的底部。是否強制將選擇移到後面？
+Selected component(s) have reached the top of their layer. Do you want to force the selection to the top?|所選元件已到達其圖層的頂部。是否強制將選擇移到前面？
+Selection contains components that cannot be mirrored. Do you want to exclude them?|選擇包含無法映象的元件。是否排除它們？
+Selection contains components that cannot be rotated. Do you want to exclude them?|選擇包含無法旋轉的元件。是否排除它們？
+Semiconductors|半導體
+Send Backward|後移一層
+Send Selection to Back|將選擇移到後面
+Server error, please try again.|伺服器錯誤，請重試。
+Seven|七
+Shaft Down|軸向下
+Shaft Up|軸向上
+Shape|形狀
+Shapes|形狀
+Show Bracket|顯示支架
+Show Grid|顯示網格
+Show Resize Dimensions|顯示調整大小尺寸
+Show Rulers|顯示標尺
+Shroud|護罩
+Shrouded|帶護罩
+Single Rail|單軌
+Single Rods|單杆
+Size|大小
+Sizing Mode|大小模式
+Small-button B7G|小按鈕B7G
+Smooth|平滑
+Snap To|對齊到
+Soap Bar|肥皂條
+Solid|實線
+South|南
+Spacing|間距
+Square|方形
+Square BR-3|方形BR-3
+Standard|標準
+Start Arrow|開始箭頭
+Start Recording|開始錄製
+Stereo|立體聲
+Sticky Points|吸附點
+Stop Recording|停止錄製
+Stratocaster|Stratocaster
+Strip Color|條帶顏色
+Stripe|條紋
+Stripe 1|條紋1
+Stripe 2|條紋2
+Stripe Color|條紋顏色
+Stripe Color 1|條紋顏色1
+Stripe Color 2|條紋顏色2
+Style|樣式
+Submit a Bug|提交錯誤報告
+Suppressor grid|抑制柵極
+Switched|開關
+Switches|開關
+Tab|標籤
+Tab Border|標籤邊框
+Tabbed Toolbar|標籤工具欄
+Taper|錐度
+Telecaster|Telecaster
+Terminal Spacing|端子間距
+Terminals|端子
+Test|測試
+Text|文字
+Text Color|文字顏色
+Theme|主題
+There are unsaved changes. Would you like to save them?|有未儲存的更改。是否儲存？
+Thickness|厚度
+Three|三
+Through Hole|通孔
+Tick|刻度
+Tick Width|刻度寬度
+Ticks|刻度
+Ticks (Uniform)|刻度（均勻）
+Ticks + Numeric (0/5.5/11)|刻度 + 數字 (0/5.5/11)
+Title|標題
+Toolbox|工具箱
+Top|頂部
+Top Lead|頂部引線
+Top Left|左上
+Top Right|右上
+Top-to-Bottom|從上到下
+Trace|走線
+Trace Color|走線顏色
+Trace Mask|走線掩膜
+Transform Selection|變換選擇
+Triangle|三角形
+Tubular|管狀
+Tubes|電子管
+Two|二
+Type|型別
+Ultra-miniature|超微型
+Underside Pad Color|底面焊盤顏色
+Underside Trace Color|底面走線顏色
+Undo|復原
+Ungroup Selection|取消組合
+Unit|單位
+Upload A Project|上傳專案
+User Manual|使用者手冊
+Value|值
+Version history is not available.|版本歷史不可用。
+Vertical|垂直
+Vertical Alignment|垂直對齊
+Vertical Inline|垂直內聯
+Vertical Offset 1|垂直偏移1
+Vertical Offset 2|垂直偏移2
+View|檢視
+Visible|可見
+Voltage|電壓
+Wafer|晶圓
+Warning|警告
+Width|寬度
+Winding Spacing|繞組間距
+Wiring|佈線
+X-axis|X軸
+Y-axis|Y軸
+Zoom|縮放
+base of 10|10進位制
+base of 2|2進位制
+hold %s and drag to unstick from|按住%s並拖動以從...脫離
+Add a Curve|新增曲線
+Clear|清除
+Insert Image|插入影象
+Load From File|從檔案載入
+Loadline Editor|負載線編輯器
+Max Current (mA)|最大電流(mA)
+Max Dissipation (W)|最大功耗(W)
+Max Voltage (V)|最大電壓(V)
+Save To File|儲存到檔案
+Update Axis|更新軸
+Apply Variant|應用變體
+Save as Building Block|另存新檔建構區塊
+Select|選擇
+Unlock|解鎖
+Are you sure you want to clear the chat history for this project? This action cannot be undone!|您確定要清除此專案的聊天歷史記錄嗎？此操作無法復原！
+Component reordering is possible only when Project Explorer is sorted by z-index.|只有在專案資源管理器按z-index排序時才能重新排序元件。
+Could not apply changes. Check the log for details.|無法應用更改。請檢視日誌瞭解詳情。
+Exporting outline for board %s to file %s|正在將電路板%s的輪廓匯出到檔案%s
+Failed to export the project to gerber. Please check the log for details|無法將專案匯出為gerber格式。請檢視日誌瞭解詳情
+Forgot Password?|忘記密碼？
+Gerber Export|Gerber匯出
+Gerber export completed successfully. The following files were created:%s|Gerber匯出成功完成。已建立以下檔案：%s
+Get Premium|獲取高階版
+Netlist files|網表檔案
+No proximity issues detected.|未檢測到間距問題。
+Nothing to export.|沒有可匯出的內容。
+Password|密碼
+Send|傳送
+There are some components that are outside of the bounds of boards.%sThey will be ignored unless you add a board component underneath them.%sDo you want to continue?|有些元件超出了電路板的邊界。%s除非您在它們下方新增電路板元件，否則它們將被忽略。%s是否繼續？
+User Name|使用者名稱
+AI Circuit Analyzer|AI電路分析器
+Cloud|雲
+Compare With...|與...比較
+Connect to Patreon|連線到Patreon
+Export|匯出
+Export to Gerber|匯出為Gerber
+Generate DIYLC Netlist (excl. Switches)|生成DIYLC網表（不含開關）
+Generate DIYLC Netlist (incl. Switches)|生成DIYLC網表（含開關）
+Generate Spice Netlist (excl. Switches)|生成Spice網表（不含開關）
+Generate Spice Netlist (incl. Switches)|生成Spice網表（含開關）
+Silkscreen|絲印
+Virtual Multimeter (excl. Switches)|虛擬萬用表（不含開關）
+Virtual Multimeter (incl. Switches)|虛擬萬用表（含開關）
+Become a Patreon and enjoy perks|成為Patreon支持者，享受特權
+Join Patreon|加入Patreon
+
+<empty>|<空白>
+Success|成功
+Could not open file. %s|無法開啟檔案。%s
+Could not save to file. %s|無法儲存到檔案。%s
+Could not export to PDF. %s|無法匯出為 PDF。%s
+Could not export to PNG. %s|無法匯出為 PNG。%s
+Could not export to Gerber file. %s|無法匯出為 Gerber 檔案。%s
+Could not print. %s|無法列印。%s
+Could not import netlist file: %s|無法匯入網表檔案：%s
+No building blocks found to export.|未找到可匯出的建構區塊。
+No building blocks selected for export.|未選擇要匯出的建構區塊。
+Could not export building blocks. Please check the log for details|無法匯出建構區塊。請檢視日誌瞭解詳情
+Building blocks exported to "%s".|建構區塊已匯出到 "%s"。
+Could not export building blocks: %s|無法匯出建構區塊：%s
+%s building block(s) imported from "%s".|已從 "%2$s" 匯入 %1$s 個建構區塊。
+Could not import building blocks: %s|無法匯入建構區塊：%s
+No variants found to export.|未找到可匯出的變體。
+No variants selected for export.|未選擇要匯出的變體。
+Could not export variants. Please check the log for details|無法匯出變體。請檢視日誌瞭解詳情
+Variants exported to "%s".|變體已匯出到 "%s"。
+Could not export variants: %s|無法匯出變體：%s
+%s variant(s) imported from "%s".|已從 "%2$s" 匯入 %1$s 個變體。
+Could not import variants: %s|無法匯入變體：%s
+Edit Project|編輯專案
+Component Categories|元件類別
+Reset All|全部重置
+Controllers|控制器
+Displays & Outputs|顯示與輸出
+Modules & Breakouts|模組與擴充套件板
+Robotics|機器人
+Sensors|感測器
+SMD|SMD
+High DPI Rendering|高 DPI 渲染
+Node Name Tooltips|節點名稱提示
+Show AI Assistant|顯示 AI 助手
+Show Project Explorer|顯示專案瀏覽器
+Gray|灰色
+Me|我
+AI Assistant|AI 助手
+Ask me anything|有什麼問題儘管問我
+Please log into your cloud account to use the AI assistant|請登入您的雲賬戶以使用 AI 助手
+You are currently subscribed to the '%s' tier, expiring on %s, with %s credits remaining.|您當前訂閱的是 '%s' 等級，到期日為 %s，剩餘 %s 積分。
+To subscribe to one of the premium tiers, unlock advanced AI models and get more credits, visit %s and become a Patreon supporter.|如需訂閱高階等級、解鎖高階 AI 模型並獲得更多積分，請存取 %s 併成為 Patreon 支持者。
+All the details about the AI Assistant limits and other benefits will be specified there.|有關 AI 助手限制和其他福利的所有詳情都將在那裡說明。
+If you are already a Patreon supporter, make sure to link your account with the DIYLC Cloud account from the 'Cloud' menu.|如果您已經是 Patreon 支持者，請務必透過 '雲' 選單將您的賬戶與 DIYLC 雲賬戶關聯。
+Thank you for supporting further development of DIYLC!|感謝您支援 DIYLC 的進一步開發！
+Failed to retrieve chat history.|無法獲取聊天歷史記錄。
+Welcome to the DIYLC AI Assistant!|歡迎使用 DIYLC AI 助手！
+I'm here to help you design, build, and troubleshoot your electronics projects using DIY Layout Creator (DIYLC). You can ask me questions about:|我可以幫助您使用 DIY Layout Creator (DIYLC) 設計、製作和排查電子專案。您可以向我詢問以下方面的問題：
+Electronics theory or concepts:|電子理論或概念：
+DIYLC features and usage:|DIYLC 功能和用法：
+Your current circuit project:|您當前的電路專案：
+e.g.,|例如，
+Feel free to ask your own question or use one of these examples to get started!|歡迎提出您自己的問題，或使用上面的示例之一開始！
+Waiting for the response...|正在等待回覆...
+Failed to retrieve the response from the server.|無法從伺服器獲取回覆。
+Failed to delete chat history from the server.|無法從伺服器刪除聊天歷史記錄。
+Chat history exported successfully.|聊天歷史記錄匯出成功。
+Failed to open premium subscription page. Please visit %s manually.|無法開啟高階訂閱頁面。請手動存取 %s。
+45 degrees clockwise|順時針45度
+135 degrees clockwise|順時針135度
+225 degrees clockwise|順時針225度
+315 degrees clockwise|順時針315度
+1 throws / 2 positions|1 擲 / 2 檔
+2 throws / 2 positions|2 擲 / 2 檔
+2 throws / 3 positions / OFF even positions|2 擲 / 3 檔 / 偶數檔斷開
+3 throws / 3 positions|3 擲 / 3 檔
+3 throws / 5 positions / SHORT even positions|3 擲 / 5 檔 / 偶數檔短接
+4 throws / 4 positions|4 擲 / 4 檔
+5 throws / 5 positions|5 擲 / 5 檔
+6 throws / 6 positions|6 擲 / 6 檔
+7 throws / 7 positions|7 擲 / 7 檔
+8 throws / 8 positions|8 擲 / 8 檔
+9 throws / 9 positions|9 擲 / 9 檔
+10 throws / 10 positions|10 擲 / 10 檔
+11 throws / 11 positions|11 擲 / 11 檔
+12 throws / 12 positions|12 擲 / 12 檔
+4 band|4 色環
+5 band|5 色環
+DP3T (Import 5-Position Strat)|DP3T（進口5檔Strat）
+DP4T (6-Position Oak Grigsby)|DP4T（6檔Oak Grigsby）
+Angle Offset|角度偏移
+Apply Model|應用型號
+Background|背景
+Circle|圓形
+Rectangle|矩形
+Coil(s)|線圈
+Configuration|配置
+Designation|標識
+Dimension Mode|尺寸模式
+Dots (Gradual)|圓點（漸變）
+Dots (Uniform)|圓點（均勻）
+Double Rails|雙軌
+Double Rods|雙杆
+Draw Standard|繪圖示準
+One|一
+Six|六
+Eight|八
+Nine|九
+Ten|十
+Filament Voltage|燈絲電壓
+Hole Type|孔型別
+Humbucking - 4 leads|降噪 - 4 根引線
+Inner 1|內層 1
+Inner 2|內層 2
+Inner 3|內層 3
+Inner 4|內層 4
+Inner 5|內層 5
+Inner 6|內層 6
+Markers|標記
+Maximum number of switching combinations exceeded. Allowed: %s, actual: %s|超出最大開關組合數。允許：%s，實際：%s
+Plated Through Hole|金屬化通孔
+Non-Plated Through Hole|非金屬化通孔
+Shorting|短路型
+Non-shorting|非短路型
+Numeric (0-10)|數字 (0-10)
+Numeric (1-10)|數字 (1-10)
+Numeric (1-11)|數字 (1-11)
+Numeric (1-12)|數字 (1-12)
+Numeric (Even, No Ticks)|數字（偶數，無刻度）
+Numeric (Even, With Ticks)|數字（偶數，有刻度）
+Poles|極數
+Screw Position|螺絲位置
+Single - North|單線圈 - 北極
+Single - South|單線圈 - 南極
+Sort by Name|按名稱排序
+Sort by Type|按型別排序
+Sort by Z-index|按 Z 順序排序
+Source Style|源樣式
+Source Type|源型別
+Terminal|端子
+Underside Display|底面顯示
+Underside Offset|底面偏移
+Virtual Multimeter|虛擬萬用表
+Title Block|標題欄
+Tubular Beveled|斜角管狀
+TO-92 w/ 2 Leads|TO-92（2 引腳）
+TO-92 w/ 3 Leads|TO-92（3 引腳）
+Lin|線性
+Log|對數
+Rev log|反對數
+Align & Distribute|對齊與分佈
+Align Left|左對齊
+Align Right|右對齊
+Align Top|頂部對齊
+Align Bottom|底部對齊
+Align Horizontal Centers|水平居中對齊
+Align Vertical Centers|垂直居中對齊
+Distribute Centers Horizontally|水平分佈中心
+Distribute Spacing Horizontally|水平分佈間距
+Distribute Centers Vertically|垂直分佈中心
+Distribute Spacing Vertically|垂直分佈間距
+No matching components found.|未找到匹配的元件。
+Variant name:|變體名稱：
+Block name:|建構區塊名稱：
+A building block named "%s" already exists. Overwrite it?|名為 "%s" 的建構區塊已存在。是否覆蓋？
+Nudge Selection|微調選擇
+Include stuck|包括粘附的元件
+Enter group name:|輸入組名稱：
+Group Components|組合元件
+Could not apply changes to the selection. Check the log for details.|無法將更改應用到所選內容。請檢視日誌瞭解詳情。
+The project has changed since these changes were proposed, so they can no longer be applied.|自提出這些更改以來專案已被修改，因此無法再應用這些更改。
+Ask again|重新提問
+Proposed Changes:|建議的更改：
+Apply Changes|應用更改
+Warnings during apply:|應用時的警告：
+Changes applied|已應用更改
+Add %s|新增 %s
+Modify %s|修改 %s
+Remove %s|刪除 %s
+Send %s behind %s|將 %s 移到 %s 後面
+Bring %s in front of %s|將 %s 移到 %s 前面
+Consulting the digital oracle...|正在請教數字神諭……
+Firing up the neural networks...|正在啟動神經網路……
+Translating human intent into robot action...|正在把人類的意圖翻譯成機器人的行動……
+Asking the AI brain...|正在詢問 AI 大腦……
+Crunching some ones and zeros...|正在處理一堆 0 和 1……
+The AI is thinking... smoke may appear!|AI 正在思考……可能會冒煙！
+Our robot overlords are considering your prompt...|我們的機器人霸主正在考慮您的問題……
+The AI is processing your request. Give it a moment...|AI 正在處理您的請求，請稍候……
+Synthesizing a response for you...|正在為您合成回答……
+Waking up the AI hamster...|正在叫醒 AI 倉鼠……
+Hold tight! Generating a response...|抓緊了！正在生成回答……
+The AI is formulating a plan...|AI 正在制定計劃……
+Bleep bloop... processing...|嗶嗶啵啵……處理中……
+Reticulating splines...|正在網格化樣條曲線……
+Applying machine learning magic...|正在施展機器學習魔法……
+Calculating the meaning of life, the universe, and everything...|正在計算生命、宇宙以及一切的意義……
+Polishing the silicon chips...|正在打磨矽晶片……
+Downloading more RAM...|正在下載更多記憶體……
+Training a tiny neural net just for this...|正在專門為此訓練一個小小的神經網路……
+Beep boop beep... generating...|嗶 啵 嗶……生成中……
+Asking ChatGPT's older, wiser cousin...|正在請教 ChatGPT 那位更年長、更睿智的表親……
+Navigating the quantum realm...|正在穿越量子領域……
+Spinning up the GPU fans...|正在讓 GPU 風扇轉起來……
+Aligning the data crystals...|正在校準資料水晶……
+Pondering the digital orb...|正在凝視數字水晶球……
+Feeding your prompt to the algorithmic beast...|正在把您的問題餵給演算法巨獸……
+Engaging the flux capacitor...|正在啟動通量電容器……
+Warming up the AI's logic circuits...|正在預熱 AI 的邏輯電路……
+Transmitting your request into the cyber-ether...|正在把您的請求傳送到賽博以太……
+The AI is busy reading a textbook to answer this...|AI 正在翻閱教科書來回答這個問題……
+Replace %s with %s|將 %s 替換為 %s
+Reconnect %s to %s|將 %s 重新連線到 %s
+Editing your circuit:|編輯您的電路：
+Generating new layouts:|生成新的佈局：
+AI Circuit Analyzer requires a DIYLC Cloud account. Would you like to log in now?|AI電路分析器需要 DIYLC Cloud 賬戶。是否立即登入？
+System|系統
+UI theme selection will be applied after the application is restarted.|介面主題選擇將在應用程式重啟後生效。
+Pin Names|引腳名稱
+Pin Labels|引腳標籤
+Names|名稱
+Hardware|五金件
+Sides|側面
+All|全部
+Front and Back|前後
+Click to choose from %s variants|點選從 %s 個變體中選擇
+Flange|法蘭
+Set default variant|設為預設變體
+Remove default variant|取消預設變體
+Delete variant|刪除變體
+Are you sure you want to delete variant "%s"?|確定要刪除變體“%s”嗎？
+Delete|刪除
+Set default model|設為預設型號
+Remove default model|取消預設型號
+Value Notation|數值表示法
+Decimal (4.7K, 0.22uF, 6.3V)|小數 (4.7K, 0.22uF, 6.3V)
+RKM (4K7, 0u22, 6V3)|RKM (4K7, 0u22, 6V3)
+Fade Copper Under Board|淡化板下銅箔
+Board Side|板面
+Bottom Traces|底層走線
+Top Traces|頂層走線
+Canvas|畫布
+UI|介面
+Auto|自動
+Engineering Paper|工程紙
+PCB Green|PCB 綠
+High Contrast|高對比度
+Search|搜尋
+Search (press %s to jump here)|搜尋（按 %s 跳轉到此處）
